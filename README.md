@@ -6,6 +6,19 @@ remove them safely, prove it was done, and follow up with data brokers.
 It runs on a **synthetic** data estate for a fictional loyalty company. Every person in it is made up.
 No real personal data is used.
 
+## Key findings (`run.py evaluate`, 20 requests, 320 fictional people, 4,012 records in 14 locations)
+
+| Measure | Result |
+|---|---|
+| Finding a person's records | Precision **99.8%**, recall **92.3%** (exact email or name search: 57.6% / 69.3%) |
+| Wrong-person records picked up | **1** (exact-match search: 226) |
+| Other people's records changed by mistake | **0 of 3,361** |
+| Personal data left after removal | 34 of 419 records (8.1%); 26 of those are already in the human review queue |
+| Tampering with the audit log | Detected (hash chain) |
+| Broker opt-outs | 16 tracked, 7 confirmed down, 9 still listed and scheduled for re-check |
+
+The data and its messiness are synthetic and built by me, so real data will be harder.
+
 ## What it does
 
 | Step | Command | What happens |
@@ -112,3 +125,7 @@ dbt_project/        staging views + two marts that copy personal data
 ```
 
 Stack: Python, DuckDB, dbt (dbt-duckdb), SQLite, RapidFuzz.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
