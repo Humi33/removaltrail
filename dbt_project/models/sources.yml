@@ -1,0 +1,13 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: customers
+        meta: {contains_pii: true}
+      - name: orders
+        meta: {contains_pii: true}
+      - name: support_tickets
+        meta: {contains_pii: true}
+      - name: marketing_contacts
+        meta: {contains_pii: true}

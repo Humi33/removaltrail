@@ -1,0 +1,10 @@
+version: 2
+models:
+  - name: mart_customer_360
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+  - name: mart_marketing_audience
+    columns:
+      - name: audience_key
+        tests: [unique, not_null]

@@ -1,0 +1,7 @@
+removaltrail:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('RT_WAREHOUSE') }}"
+      threads: 1

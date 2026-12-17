@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+estate/
+work/
+dbt_project/target/
+dbt_project/logs/
+logs/
+.user.yml

@@ -1,0 +1,165 @@
+{
+  "estate": {
+    "people": 320,
+    "records": 4012,
+    "requests": 20
+  },
+  "records_searched": 4012,
+  "discovery": {
+    "full": {
+      "tp": 409,
+      "fp": 1,
+      "fn": 34,
+      "precision": 99.8,
+      "recall": 92.3
+    },
+    "no_expansion": {
+      "tp": 386,
+      "fp": 0,
+      "fn": 57,
+      "precision": 100.0,
+      "recall": 87.1
+    },
+    "baseline": {
+      "tp": 307,
+      "fp": 226,
+      "fn": 136,
+      "precision": 57.6,
+      "recall": 69.3
+    }
+  },
+  "per_location": {
+    "broker.broker_listings": {
+      "tp": 15,
+      "fp": 1,
+      "fn": 0,
+      "precision": 93.8,
+      "recall": 100.0
+    },
+    "crm.customers": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100.0,
+      "recall": 100.0
+    },
+    "crm.marketing_contacts": {
+      "tp": 33,
+      "fp": 0,
+      "fn": 7,
+      "precision": 100.0,
+      "recall": 82.5
+    },
+    "crm.orders": {
+      "tp": 43,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100.0,
+      "recall": 100.0
+    },
+    "crm.support_tickets": {
+      "tp": 37,
+      "fp": 0,
+      "fn": 4,
+      "precision": 100.0,
+      "recall": 90.2
+    },
+    "export.archive/backup_2025_q4.csv": {
+      "tp": 9,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100.0,
+      "recall": 100.0
+    },
+    "export.newsletter_export.csv": {
+      "tp": 26,
+      "fp": 0,
+      "fn": 5,
+      "precision": 100.0,
+      "recall": 83.9
+    },
+    "export.partner_feed.csv": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100.0,
+      "recall": 100.0
+    },
+    "warehouse.main.mart_customer_360": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100.0,
+      "recall": 100.0
+    },
+    "warehouse.main.mart_marketing_audience": {
+      "tp": 53,
+      "fp": 0,
+      "fn": 7,
+      "precision": 100.0,
+      "recall": 88.3
+    },
+    "warehouse.raw.customers": {
+      "tp": 20,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100.0,
+      "recall": 100.0
+    },
+    "warehouse.raw.marketing_contacts": {
+      "tp": 33,
+      "fp": 0,
+      "fn": 7,
+      "precision": 100.0,
+      "recall": 82.5
+    },
+    "warehouse.raw.orders": {
+      "tp": 43,
+      "fp": 0,
+      "fn": 0,
+      "precision": 100.0,
+      "recall": 100.0
+    },
+    "warehouse.raw.support_tickets": {
+      "tp": 37,
+      "fp": 0,
+      "fn": 4,
+      "precision": 100.0,
+      "recall": 90.2
+    }
+  },
+  "review_queue": {
+    "items": 80,
+    "actually_subject": 26
+  },
+  "removal": {
+    "in_scope_records": 419,
+    "residual": 34,
+    "residual_rate_pct": 8.1,
+    "residual_sitting_in_review_queue": 26,
+    "residual_by_location": {
+      "crm.marketing_contacts": 7,
+      "warehouse.main.mart_marketing_audience": 7,
+      "warehouse.raw.support_tickets": 4,
+      "warehouse.raw.marketing_contacts": 7,
+      "crm.support_tickets": 4,
+      "export.newsletter_export.csv": 5
+    },
+    "retained_under_exception": 9,
+    "other_people_records_in_scope": 3361,
+    "collateral_changed": 0,
+    "requests_flagged_by_verify": 0
+  },
+  "brokers": {
+    "optouts": 16,
+    "rechecked": 16,
+    "confirmed_down": 7,
+    "still_listed": 9
+  },
+  "audit": {
+    "entries": 405,
+    "intact": true,
+    "tamper_detected": true,
+    "tamper_message": "line 6: contents changed after it was written"
+  }
+}

@@ -1,0 +1,12 @@
+name: removaltrail
+version: "1.0.0"
+profile: removaltrail
+model-paths: ["models"]
+models:
+  removaltrail:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table
+flags:
+  send_anonymous_usage_stats: false
